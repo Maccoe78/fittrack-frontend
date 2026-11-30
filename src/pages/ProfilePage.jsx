@@ -106,6 +106,7 @@ function ProfilePage() {
                                             <span className="mb-1 block text-sm text-slate-300">Name</span>
                                             <input
                                                 value={name}
+                                                data-cy="name"
                                                 onChange={(event) => setName(event.target.value)}
                                                 className="w-full rounded-xl bg-[#0b0f15] p-3 text-white"
                                                 required
@@ -118,6 +119,7 @@ function ProfilePage() {
                                             <input
                                                 type="password"
                                                 value={currentPassword}
+                                                data-cy="currentPassword"
                                                 onChange={(event) => setCurrentPassword(event.target.value)}
                                                 className="w-full rounded-xl bg-[#0b0f15] p-3 text-white"
                                                 required
@@ -130,6 +132,7 @@ function ProfilePage() {
                                             <input
                                                 type="password"
                                                 value={newPassword}
+                                                data-cy="newPassword"
                                                 onChange={(event) => setNewPassword(event.target.value)}
                                                 className="w-full rounded-xl bg-[#0b0f15] p-3 text-white"
                                             />
@@ -167,6 +170,7 @@ function ProfilePage() {
                                     <input
                                         type="password"
                                         value={deletePassword}
+                                        data-cy="deletePassword"
                                         onChange={(event) => setDeletePassword(event.target.value)}
                                         className="w-full rounded-xl bg-[#0b0f15] p-3 text-white"
                                     />
