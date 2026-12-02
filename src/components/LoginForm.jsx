@@ -19,6 +19,7 @@ function LoginForm() {
             if (!data.token) {
                 throw new Error('Login response contains no token');
             }
+            //dadadaad
 
             sessionStorage.setItem('token', data.token);
             localStorage.setItem('loggedInUserName', data.name);
