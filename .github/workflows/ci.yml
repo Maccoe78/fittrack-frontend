@@ -53,7 +53,7 @@ jobs:
           name: fittrack-frontend-image
           path: fittrack-frontend.tar
           retention-days: 1
-`
+
   e2e:
     name: Cypress end-to-end test
     needs: build
