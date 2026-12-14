@@ -5,6 +5,8 @@ import DashboardPage from './pages/DashboardPage'
 import CreateDietPage from './pages/CreateDietPage'
 import DietLogPage from './pages/DietLogPage'
 import ProfilePage from './pages/ProfilePage'
+import CoachPage from './pages/CoachPage'
+import AdminPage from './pages/AdminPage';
 
 function App() {
   return (
@@ -16,6 +18,8 @@ function App() {
       <Route path="/create-diet" element={<CreateDietPage />} />
       <Route path="/diet-log" element={<DietLogPage />} />
       <Route path="/profile" element={<ProfilePage />} />
+      <Route path="/coach" element={<CoachPage />} />
+      <Route path="/admin" element={<AdminPage />} />
     </Routes>
   )
 }
