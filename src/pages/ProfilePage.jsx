@@ -161,7 +161,7 @@ function ProfilePage() {
                             <section className="rounded-2xl border border-red-500/30 bg-[#12151d] p-6">
                                 <h2 className="mb-2 text-xl font-semibold text-red-400">Delete account</h2>
                                 <p className="mb-4 text-sm text-slate-400">
-                                    Je account en gekoppelde diet plans worden verwijderd.
+                                    Your account and associated diet plans will be deleted.
                                 </p>
                                 <label className="mb-4 block">
                                     <span className="mb-1 block text-sm text-slate-300">

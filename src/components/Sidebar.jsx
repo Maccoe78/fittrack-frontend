@@ -2,9 +2,11 @@ import { NavLink, useNavigate } from 'react-router-dom';
 
 function Sidebar() {
     const navigate = useNavigate();
+    const role = sessionStorage.getItem('role');
 
     const handleLogout = () => {
         sessionStorage.removeItem('token');
+        sessionStorage.removeItem('role');
         localStorage.removeItem('loggedInUserId');
         localStorage.removeItem('loggedInUserName');
         navigate('/login', { replace: true });
@@ -42,6 +44,17 @@ function Sidebar() {
                 <NavLink to="/profile" className={linkClass}>
                    <span>Profile</span>
                 </NavLink>
+
+                {role === 'COACH' && (
+                    <NavLink to="/coach" className={linkClass}>
+                        <span>My trainees</span>
+                    </NavLink>
+                )}
+                {role === 'ADMIN' && (
+                    <NavLink to="/admin" className={linkClass}>
+                        <span>User management</span>
+                    </NavLink>
+                )}
             </nav>
 
             <div className="mt-auto border-t border-white/10 pt-6 text-sm text-slate-400">

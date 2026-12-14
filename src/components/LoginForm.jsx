@@ -21,6 +21,7 @@ function LoginForm() {
             }
 
             sessionStorage.setItem('token', data.token);
+            sessionStorage.setItem('role', data.role);
             localStorage.setItem('loggedInUserName', data.name);
             localStorage.setItem('loggedInUserId', data.id);
             navigate('/dashboard');
